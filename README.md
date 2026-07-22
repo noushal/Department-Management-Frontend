@@ -22,7 +22,7 @@ Open `src/api.js` and set the base URL to your backend:
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "http://localhost:8090", // Update with your backend URL
+  baseURL: "http://localhost:8090",
 });
 
 export default api;
